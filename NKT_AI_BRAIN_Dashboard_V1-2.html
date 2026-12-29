@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>NKT AI BRAIN | Central Control</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--line:#263650;--text:#eef4ff;--muted:#9aabc4;--accent:#62d6c5;--blue:#77a8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#1a3150 0,#0b1220 42%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:24px 18px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:20px}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#62d6c5,#477ee8);display:grid;place-items:center;color:#071421;font-weight:900;font-size:22px}.eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:2px}.brand h1{font-size:23px;margin:2px 0 0;letter-spacing:.5px}.status{border:1px solid #315b61;background:#123039;color:#9ff3df;padding:8px 12px;border-radius:30px;font-size:12px}
+.hero{padding:30px 0 22px}.hero h2{font-size:clamp(25px,5vw,38px);line-height:1.15;margin:0 0 10px}.hero p{color:var(--muted);max-width:700px;margin:0}
+.notice{margin:18px 0;padding:13px 15px;border:1px solid #725d2b;background:#2a2518;border-radius:12px;color:#f5d991;font-size:13px}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin:26px 0 13px;gap:12px}.section-title h3{margin:0;font-size:18px}.section-title span{color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:18px;min-height:165px}.icon{font-size:25px}.card h4{margin:9px 0 5px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px}.tag{display:inline-block;margin-top:14px;border:1px solid var(--line);border-radius:20px;padding:4px 9px;color:#c6d4e9;font-size:11px}
+.command{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.command p{color:var(--muted);margin:5px 0 14px;font-size:13px}.command textarea{width:100%;min-height:92px;resize:vertical;background:#0b1423;border:1px solid #30425d;border-radius:10px;color:var(--text);padding:12px;font:inherit}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:750;cursor:pointer;background:var(--accent);color:#08202a}.btn.secondary{background:#22324a;color:#e8f0ff;border:1px solid #354965}.output{display:none;margin-top:12px;padding:12px;border-radius:10px;background:#0b1423;border:1px solid var(--line);color:#d7e5fa;font-size:13px}
+.footer{margin-top:28px;padding-top:17px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:520px){.wrap{padding:18px 13px 35px}.brand h1{font-size:19px}.status{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">N</div><div><div class="eyebrow">CENTRAL INTELLIGENCE</div><h1>NKT AI BRAIN</h1></div></div>
+ <div class="status">● Prototype dashboard · Not yet connected</div>
+</header>
+<section class="hero">
+ <div class="eyebrow">ONE BRAIN · MULTIPLE AGENTS</div>
+ <h2>Your business command centre.</h2>
+ <p>ஒரே இடத்தில் உங்கள் வணிகப் பிரிவுகளை நிர்வகிக்க உருவாக்கப்படும் மைய AI கட்டுப்பாட்டு அமைப்பு.</p>
+ <div class="notice">Prototype only: இந்த Dashboard தற்போது வடிவமைப்பு மாதிரி. AI API, database, WhatsApp, broker அல்லது 24/7 automation இன்னும் இணைக்கப்படவில்லை.</div>
+</section>
+<div class="section-title"><h3>AI Agent Departments</h3><span>Phase 1 · Four initial agents</span></div>
+<section class="grid">
+ <article class="card"><div class="icon">🚕</div><h4>NKT Tours Agent</h4><p>Enquiries, trip planning, quotations, bookings and customer follow-ups.</p><span class="tag">Travel Operations</span></article>
+ <article class="card"><div class="icon">📊</div><h4>NKT Algo Agent</h4><p>Market research, strategy checks, risk controls and trading journal.</p><span class="tag">Analysis first · No live orders</span></article>
+ <article class="card"><div class="icon">🛡️</div><h4>NKT Insurance Agent</h4><p>Lead tracking, customer education, appointment and follow-up support.</p><span class="tag">Insurance Operations</span></article>
+ <article class="card"><div class="icon">❤️</div><h4>Arogyabava Agent</h4><p>Content ideas, scripts, media planning and publishing workflow.</p><span class="tag">Health & Media</span></article>
+</section>
+<div class="section-title"><h3>Central Command</h3><span>Local demo interaction</span></div>
+<section class="command">
+ <strong>Give a sample command</strong>
+ <p>கீழே ஒரு கட்டளையை எழுதிப் பாருங்கள். இது தற்போது demo மட்டுமே; உண்மையான AI செயல்பாடு பின்னர் API மூலம் இணைக்கப்படும்.</p>
+ <textarea id="cmd" placeholder="உதாரணம்: NKT Tours-க்கான airport pickup quotation workflow உருவாக்கு..."></textarea>
+ <div class="row"><button class="btn" onclick="demo()">Submit command</button><button class="btn secondary" onclick="document.getElementById('cmd').value='';document.getElementById('out').style.display='none'">Clear</button></div>
+ <div id="out" class="output"></div>
+</section>
+<div class="section-title"><h3>System Roadmap</h3><span>Build step by step</span></div>
+<section class="grid">
+ <article class="card"><div class="icon">1️⃣</div><h4>Dashboard prototype</h4><p>Current step: create and review the mobile-friendly control screen.</p><span class="tag">In progress</span></article>
+ <article class="card"><div class="icon">2️⃣</div><h4>Agent instructions</h4><p>Define each agent's role, permitted actions and approval rules.</p><span class="tag">Next</span></article>
+ <article class="card"><div class="icon">3️⃣</div><h4>AI + Database</h4><p>Connect an AI API and secure business data storage.</p><span class="tag">Later</span></article>
+ <article class="card"><div class="icon">4️⃣</div><h4>Cloud automation</h4><p>Deploy scheduled workflows and monitoring for 24/7 operation.</p><span class="tag">Later</span></article>
+</section>
+<footer class="footer"><span>NKT AI BRAIN · Central Control System V1.0</span><span>Secure-by-design · Human approval for sensitive actions</span></footer>
+</div>
+<script>
+function demo(){const v=document.getElementById('cmd').value.trim(),o=document.getElementById('out');o.style.display='block';o.textContent=v?'Demo received: "'+v+'" — இந்த கட்டளை பதிவு செய்யப்படவில்லை அல்லது AI-க்கு அனுப்பப்படவில்லை. Backend இணைத்த பிறகு செயல்படுத்தலாம்.':'முதலில் ஒரு கட்டளையை உள்ளிடுங்கள்.';}
+</script>
+</body></html>
